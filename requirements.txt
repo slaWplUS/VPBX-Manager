@@ -1,0 +1,9 @@
+customtkinter
+requests
+truststore
+tkcalendar
+reportlab>=4.2,<5
+keyring
+wilga
+lameenc
+tzdata

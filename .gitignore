@@ -1,0 +1,29 @@
+# środowiska i cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+
+# dane konta, klucze i dane z centrali — nigdy do repozytorium
+settings.json
+el-key.json
+*.key
+historia*.csv
+historia*.json
+profil*.csv
+profil*.json
+
+# wygenerowane komunikaty głosowe
+*.mp3
+*.wav
+
+# artefakty budowania (odtwarzalne: build_windows.ps1 / build_linux.sh)
+build/
+dist/
+*.spec
+
+# pliki robocze
+docs/
+przyklady/
+.claude/

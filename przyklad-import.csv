@@ -1,0 +1,6 @@
+numer selektywnego przekierownia;500600700;
+numer docelowy;500600701;
+data;godziny początek;godziny koniec
+11/05/2026;08:00;15:00
+12/05/2026;22:00;23:00
+13/05/2026;00:00;06:00
